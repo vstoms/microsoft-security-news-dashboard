@@ -1,7 +1,8 @@
 # Latest Microsoft Security News Changes
 
-Generated: 2026-11-29T15:00:04.160Z
+Generated: 2026-11-30T18:17:05.257Z
 
+- 2026-12-01 • Microsoft Defender for Office 365 • Ikke oppgitt • Continue your investigation in Advanced Hunting
 - 2026-11-01 • Microsoft Defender for Cloud • Ikke oppgitt • Date Category Update November 4, 2026 Update Arc proxy support for Defender
 - 2026-11-01 • Microsoft Defender for Endpoint • Preview • Preview/GA
 - 2026-11-01 • Microsoft Defender for Endpoint • Ikke oppgitt • GA You can now filter devices by their Active Directory domain in
@@ -21,4 +22,3 @@ Generated: 2026-11-29T15:00:04.160Z
 - 2026-10-01 • Microsoft Defender for Cloud • Preview • Date Category Update October 28, 2026 Public preview Posture policies and recommendation
 - 2026-10-01 • Microsoft Defender for Cloud • Ikke oppgitt • New Defender server security experience
 - 2026-10-01 • Microsoft Defender for Cloud • Ikke oppgitt • GA KSPM misconfiguration recommendations moving to controller-level scope October 5, 2026
-- 2026-10-01 • Microsoft Defender for Cloud • Preview • GA On-demand malware scanning now supports scanning specific blobs, files, containers, and

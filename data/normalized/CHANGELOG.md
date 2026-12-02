@@ -1,6 +1,6 @@
 # Latest Microsoft Security News Changes
 
-Generated: 2026-11-30T18:17:05.257Z
+Generated: 2026-12-02T01:07:23.491Z
 
 - 2026-12-01 • Microsoft Defender for Office 365 • Ikke oppgitt • Continue your investigation in Advanced Hunting
 - 2026-11-01 • Microsoft Defender for Cloud • Ikke oppgitt • Date Category Update November 4, 2026 Update Arc proxy support for Defender

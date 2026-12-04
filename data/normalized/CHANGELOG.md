@@ -1,7 +1,11 @@
 # Latest Microsoft Security News Changes
 
-Generated: 2026-12-03T06:09:45.147Z
+Generated: 2026-12-04T14:17:17.595Z
 
+- 2026-12-01 • Microsoft Defender for Endpoint • Preview • Preview/GA
+- 2026-12-01 • Microsoft Defender for Endpoint • Ikke oppgitt • GA Microsoft Defender for Endpoint now extends support to Linux desktops
+- 2026-12-01 • Microsoft Defender for Endpoint • Ikke oppgitt • GA Detects and alerts on unauthorized modifications to Defender configurations, files, directories,
+- 2026-12-01 • Microsoft Defender for Endpoint • Ikke oppgitt • GA Memory Scan extends Microsoft Defender for Endpoint protection capabilities on Linux
 - 2026-12-01 • Microsoft Defender for Office 365 • Ikke oppgitt • Continue your investigation in Advanced Hunting
 - 2026-11-01 • Microsoft Defender for Cloud • Ikke oppgitt • Date Category Update November 4, 2026 Update Arc proxy support for Defender
 - 2026-11-01 • Microsoft Defender for Endpoint • Preview • Preview/GA
@@ -13,12 +17,8 @@ Generated: 2026-12-03T06:09:45.147Z
 - 2026-11-01 • Microsoft Defender XDR • Ikke oppgitt • New navigation
 - 2026-11-01 • Microsoft Defender XDR • Ikke oppgitt • New
 - 2026-11-01 • Microsoft Defender XDR • Ikke oppgitt • New location
+- 2026-11-01 • Microsoft Entra • Preview • Public Preview - Hard deletion protection
+- 2026-11-01 • Microsoft Entra • Ikke oppgitt • New feature
+- 2026-11-01 • Microsoft Entra • Preview • Public Preview - Role-enabled group synchronization
+- 2026-11-01 • Microsoft Entra • Preview • Public Preview - Microsoft Entra Backup and Recovery Premium
 - 2026-11-01 • Microsoft Sentinel • Ikke oppgitt • SAP solution pricing for ISOC customers
-- 2026-11-01 • Security Exposure Management • Preview • Codename MDASH - Finding validation and scan improvements
-- 2026-11-01 • Unified SecOps • Ikke oppgitt • Domain filter in device inventory portal
-- 2026-11-01 • Unified SecOps • Ikke oppgitt • New navigation
-- 2026-11-01 • Unified SecOps • Ikke oppgitt • New
-- 2026-11-01 • Unified SecOps • Ikke oppgitt • New location
-- 2026-10-01 • Microsoft Defender for Cloud • Preview • Date Category Update October 28, 2026 Public preview Posture policies and recommendation
-- 2026-10-01 • Microsoft Defender for Cloud • Ikke oppgitt • New Defender server security experience
-- 2026-10-01 • Microsoft Defender for Cloud • Ikke oppgitt • GA KSPM misconfiguration recommendations moving to controller-level scope October 5, 2026

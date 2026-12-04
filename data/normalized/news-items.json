@@ -22,7 +22,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.754Z",
+    "source_fetched_at": "2026-12-04T14:17:11.253Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -49,7 +49,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.754Z",
+    "source_fetched_at": "2026-12-04T14:17:11.253Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -76,7 +76,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.754Z",
+    "source_fetched_at": "2026-12-04T14:17:11.253Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -103,7 +103,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.754Z",
+    "source_fetched_at": "2026-12-04T14:17:11.253Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -131,7 +131,7 @@
       "AI"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.754Z",
+    "source_fetched_at": "2026-12-04T14:17:11.253Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -162,7 +162,7 @@
       "Teams"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.754Z",
+    "source_fetched_at": "2026-12-04T14:17:11.253Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -189,7 +189,7 @@
       "AI"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.754Z",
+    "source_fetched_at": "2026-12-04T14:17:11.253Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -219,7 +219,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.754Z",
+    "source_fetched_at": "2026-12-04T14:17:11.253Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -246,7 +246,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.754Z",
+    "source_fetched_at": "2026-12-04T14:17:11.253Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -273,7 +273,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.754Z",
+    "source_fetched_at": "2026-12-04T14:17:11.253Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -301,7 +301,7 @@
       "Automatisering"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.754Z",
+    "source_fetched_at": "2026-12-04T14:17:11.253Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -328,7 +328,7 @@
       "Hunting"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-xdr/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.754Z",
+    "source_fetched_at": "2026-12-04T14:17:11.253Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -355,7 +355,7 @@
       "Hunting"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -383,7 +383,7 @@
       "Teams"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -411,7 +411,7 @@
       "Teams"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -438,7 +438,7 @@
       "Hunting"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -465,7 +465,7 @@
       "Teams"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -492,7 +492,7 @@
       "Teams"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -519,7 +519,7 @@
       "Teams"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -546,7 +546,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -573,7 +573,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -600,7 +600,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -627,7 +627,7 @@
       "Teams"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -654,7 +654,7 @@
       "Teams"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -681,7 +681,7 @@
       "Teams"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -708,7 +708,7 @@
       "Teams"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -735,7 +735,7 @@
       "Hunting"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -764,7 +764,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -791,13 +791,131 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-office-365/defender-for-office-365-whats-new",
-    "source_fetched_at": "2026-12-03T06:09:39.819Z",
+    "source_fetched_at": "2026-12-04T14:17:11.476Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
     "content_fingerprint": "04a3df8da56c4a2fe2c0946fe91bc337dbb2884c987afc34f447fdd4979cecd7",
     "first_seen_at": "2026-09-09T10:43:17.994Z",
     "updated_at": "2026-09-09T10:43:17.994Z"
+  },
+  {
+    "id": "microsoft-defender-for-endpoint-12-preview-ga",
+    "product_slug": "microsoft-defender-for-endpoint",
+    "product": "Microsoft Defender for Endpoint",
+    "category": "Endpoint Security",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "Preview/GA",
+    "summary_no": "Description Feature Microsoft Defender support for Linux Desktops",
+    "impact_no": "Middels påvirkning: relevant for produksjonsbruk, drift eller sikkerhetsforbedring.",
+    "published_at": "2026-12-01",
+    "month": "2026-12",
+    "month_label": "Desember",
+    "release_stage": "Preview",
+    "platforms": [
+      "Endpoint"
+    ],
+    "theme_tags": [
+      "Endpoint"
+    ],
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "b8ef95d22fe86cc1163dc646582c069b91c1131d7faef4fe87ab84edf6c586ed",
+    "first_seen_at": "2026-12-04T14:17:11.531Z",
+    "updated_at": "2026-12-04T14:17:11.531Z"
+  },
+  {
+    "id": "microsoft-defender-for-endpoint-12-ga-microsoft-defender-for-endpoint-now-extends-support-to-linux-desktops",
+    "product_slug": "microsoft-defender-for-endpoint",
+    "product": "Microsoft Defender for Endpoint",
+    "category": "Endpoint Security",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "GA Microsoft Defender for Endpoint now extends support to Linux desktops",
+    "summary_no": "Microsoft Defender for Endpoint now extends support to Linux desktops . All Linux distributions currently supported on servers are also supported on Linux desktops. Deployment methods and security capabilities remain consistent across both Linux servers and desktops. For details on licensing and supported distributions, see prerequisites for Microsoft Defender on Linux Available in Microsoft Defender for Endpoint on Linux version 101.26102.0001 and above",
+    "impact_no": "Middels påvirkning: relevant for produksjonsbruk, drift eller sikkerhetsforbedring.",
+    "published_at": "2026-12-01",
+    "month": "2026-12",
+    "month_label": "Desember",
+    "release_stage": "Ikke oppgitt",
+    "platforms": [
+      "Endpoint"
+    ],
+    "theme_tags": [
+      "Endpoint"
+    ],
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "52d1d06c467d125f51448d1518c7be120672b9a630101bd83de576422147d51b",
+    "first_seen_at": "2026-12-04T14:17:11.531Z",
+    "updated_at": "2026-12-04T14:17:11.531Z"
+  },
+  {
+    "id": "microsoft-defender-for-endpoint-12-ga-detects-and-alerts-on-unauthorized-modifications-to-defender-configurations-files-directories",
+    "product_slug": "microsoft-defender-for-endpoint",
+    "product": "Microsoft Defender for Endpoint",
+    "category": "Endpoint Security",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "GA Detects and alerts on unauthorized modifications to Defender configurations, files, directories,",
+    "summary_no": "Detects and alerts on unauthorized modifications to Defender configurations, files, directories, processes, and services, including attempts by root users. Tampering activity is surfaced through alerts, the device timeline, and Advanced Hunting without blocking the activity. Available in Microsoft Defender for Endpoint on Linux version 101.26102.0001 and later. Tamper protection in audit mode will be enabled by default, with a gradual rollout beginning in early December 2026. Feature Memory scan for Linux",
+    "impact_no": "Høy operasjonell påvirkning: bør vurderes raskt for migrering, deteksjoner eller arbeidsflyt.",
+    "published_at": "2026-12-01",
+    "month": "2026-12",
+    "month_label": "Desember",
+    "release_stage": "Ikke oppgitt",
+    "platforms": [
+      "Endpoint"
+    ],
+    "theme_tags": [
+      "Hunting",
+      "Endpoint"
+    ],
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "4064759fdb8a8f007ad74b74f513c61f8c85093542031e92353a3a6ace978a55",
+    "first_seen_at": "2026-12-04T14:17:11.531Z",
+    "updated_at": "2026-12-04T14:17:11.531Z"
+  },
+  {
+    "id": "microsoft-defender-for-endpoint-12-ga-memory-scan-extends-microsoft-defender-for-endpoint-protection-capabilities-on-linux",
+    "product_slug": "microsoft-defender-for-endpoint",
+    "product": "Microsoft Defender for Endpoint",
+    "category": "Endpoint Security",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "GA Memory Scan extends Microsoft Defender for Endpoint protection capabilities on Linux",
+    "summary_no": "Memory Scan extends Microsoft Defender for Endpoint protection capabilities on Linux by enabling inspection of process memory for known malicious behaviours and memory-resident threats, providing an additional layer of protection against advanced attacks. Memory-resident threats are increasingly challenging for security teams because they can execute directly in memory with little or no footprint on disk, making them more difficult to detect using traditional file-based scanning techniques. Memory Scan helps improve visibility into these threats and strengthens protection against sophisticated attack methods such as in-memory malware and malicious code injection. Available in Defender version 101.26071.0005 or later.",
+    "impact_no": "Middels påvirkning: relevant for produksjonsbruk, drift eller sikkerhetsforbedring.",
+    "published_at": "2026-12-01",
+    "month": "2026-12",
+    "month_label": "Desember",
+    "release_stage": "Ikke oppgitt",
+    "platforms": [
+      "Endpoint"
+    ],
+    "theme_tags": [
+      "Endpoint",
+      "Teams"
+    ],
+    "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "31b9770b00a0979518c17e665a87ca9b18d480595d7a7d501481424ed2e5672f",
+    "first_seen_at": "2026-12-04T14:17:11.531Z",
+    "updated_at": "2026-12-04T14:17:11.531Z"
   },
   {
     "id": "microsoft-defender-for-endpoint-11-preview-ga",
@@ -820,7 +938,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -849,7 +967,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -879,7 +997,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -909,7 +1027,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -940,7 +1058,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -969,7 +1087,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -998,7 +1116,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1025,7 +1143,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1055,7 +1173,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1087,7 +1205,7 @@
       "Teams"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1116,7 +1234,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1143,7 +1261,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1170,7 +1288,7 @@
       "AI"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1199,7 +1317,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1229,7 +1347,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1259,7 +1377,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1288,7 +1406,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1317,7 +1435,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1344,7 +1462,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1371,7 +1489,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1398,7 +1516,7 @@
       "AI"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1425,7 +1543,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1452,7 +1570,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1481,7 +1599,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1508,7 +1626,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1538,7 +1656,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1565,7 +1683,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1594,7 +1712,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1623,7 +1741,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1650,7 +1768,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1677,7 +1795,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1706,7 +1824,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1735,7 +1853,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1764,7 +1882,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1791,7 +1909,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1820,7 +1938,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1849,7 +1967,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1878,7 +1996,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1905,7 +2023,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1932,7 +2050,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1959,7 +2077,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -1988,7 +2106,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2017,7 +2135,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2044,7 +2162,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2073,7 +2191,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2102,7 +2220,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2131,7 +2249,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2158,7 +2276,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2187,7 +2305,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-endpoint/whats-new-in-microsoft-defender-endpoint",
-    "source_fetched_at": "2026-12-03T06:09:39.871Z",
+    "source_fetched_at": "2026-12-04T14:17:11.531Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2219,7 +2337,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2250,7 +2368,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2277,7 +2395,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2307,7 +2425,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2334,7 +2452,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2361,7 +2479,7 @@
       "Automatisering"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2391,7 +2509,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2421,7 +2539,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2448,7 +2566,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2478,7 +2596,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2505,7 +2623,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2532,7 +2650,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2559,7 +2677,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2586,7 +2704,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2613,7 +2731,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2640,7 +2758,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2667,7 +2785,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2694,7 +2812,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2722,7 +2840,7 @@
       "Hunting"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2752,7 +2870,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2779,7 +2897,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2806,7 +2924,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2836,7 +2954,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2863,7 +2981,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2890,7 +3008,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2921,7 +3039,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2948,7 +3066,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -2975,7 +3093,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3003,7 +3121,7 @@
       "AI"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3030,7 +3148,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3058,7 +3176,7 @@
       "Hunting"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3085,7 +3203,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/defender-for-identity/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.005Z",
+    "source_fetched_at": "2026-12-04T14:17:11.896Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3112,7 +3230,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3139,7 +3257,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3166,7 +3284,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3193,7 +3311,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3223,7 +3341,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3250,7 +3368,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3280,7 +3398,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3309,7 +3427,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3338,7 +3456,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3365,7 +3483,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3394,7 +3512,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3421,7 +3539,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3448,7 +3566,7 @@
       "Automatisering"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3475,7 +3593,7 @@
       "Container"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3502,7 +3620,7 @@
       "Container"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3531,7 +3649,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3560,7 +3678,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3589,7 +3707,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3618,7 +3736,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3649,7 +3767,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3676,7 +3794,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3705,7 +3823,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3732,7 +3850,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3759,7 +3877,7 @@
       "Container"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3786,7 +3904,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3813,7 +3931,7 @@
       "Container"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3842,7 +3960,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3869,7 +3987,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3899,7 +4017,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3929,7 +4047,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3956,7 +4074,7 @@
       "Container"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -3983,7 +4101,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4010,7 +4128,7 @@
       "Container"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4037,7 +4155,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4064,7 +4182,7 @@
       "Container"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4091,7 +4209,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4118,7 +4236,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4147,7 +4265,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/defender-for-cloud/release-notes",
-    "source_fetched_at": "2026-12-03T06:09:40.138Z",
+    "source_fetched_at": "2026-12-04T14:17:12.160Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4178,7 +4296,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/unified-secops-platform/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.736Z",
+    "source_fetched_at": "2026-12-04T14:17:12.630Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4205,7 +4323,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/unified-secops-platform/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.736Z",
+    "source_fetched_at": "2026-12-04T14:17:12.630Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4232,7 +4350,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/unified-secops-platform/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.736Z",
+    "source_fetched_at": "2026-12-04T14:17:12.630Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4259,7 +4377,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/unified-secops-platform/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.736Z",
+    "source_fetched_at": "2026-12-04T14:17:12.630Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4287,7 +4405,7 @@
       "AI"
     ],
     "url": "https://learn.microsoft.com/en-us/unified-secops-platform/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.736Z",
+    "source_fetched_at": "2026-12-04T14:17:12.630Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4318,7 +4436,7 @@
       "Teams"
     ],
     "url": "https://learn.microsoft.com/en-us/unified-secops-platform/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.736Z",
+    "source_fetched_at": "2026-12-04T14:17:12.630Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4345,7 +4463,7 @@
       "AI"
     ],
     "url": "https://learn.microsoft.com/en-us/unified-secops-platform/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.736Z",
+    "source_fetched_at": "2026-12-04T14:17:12.630Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4375,7 +4493,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/unified-secops-platform/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.736Z",
+    "source_fetched_at": "2026-12-04T14:17:12.630Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4402,7 +4520,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/unified-secops-platform/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.736Z",
+    "source_fetched_at": "2026-12-04T14:17:12.630Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4429,7 +4547,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/unified-secops-platform/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.736Z",
+    "source_fetched_at": "2026-12-04T14:17:12.630Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4457,7 +4575,7 @@
       "Automatisering"
     ],
     "url": "https://learn.microsoft.com/en-us/unified-secops-platform/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.736Z",
+    "source_fetched_at": "2026-12-04T14:17:12.630Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4484,7 +4602,7 @@
       "Hunting"
     ],
     "url": "https://learn.microsoft.com/en-us/unified-secops-platform/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.736Z",
+    "source_fetched_at": "2026-12-04T14:17:12.630Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4511,7 +4629,7 @@
       "Automatisering"
     ],
     "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.855Z",
+    "source_fetched_at": "2026-12-04T14:17:13.019Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4540,7 +4658,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.855Z",
+    "source_fetched_at": "2026-12-04T14:17:13.019Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4567,7 +4685,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.855Z",
+    "source_fetched_at": "2026-12-04T14:17:13.019Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4595,7 +4713,7 @@
       "Automatisering"
     ],
     "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.855Z",
+    "source_fetched_at": "2026-12-04T14:17:13.019Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4622,7 +4740,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.855Z",
+    "source_fetched_at": "2026-12-04T14:17:13.019Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4649,7 +4767,7 @@
       "Teams"
     ],
     "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.855Z",
+    "source_fetched_at": "2026-12-04T14:17:13.019Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4676,7 +4794,7 @@
       "AI"
     ],
     "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.855Z",
+    "source_fetched_at": "2026-12-04T14:17:13.019Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4703,7 +4821,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.855Z",
+    "source_fetched_at": "2026-12-04T14:17:13.019Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4732,7 +4850,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.855Z",
+    "source_fetched_at": "2026-12-04T14:17:13.019Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4761,7 +4879,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.855Z",
+    "source_fetched_at": "2026-12-04T14:17:13.019Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4791,7 +4909,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.855Z",
+    "source_fetched_at": "2026-12-04T14:17:13.019Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4820,7 +4938,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.855Z",
+    "source_fetched_at": "2026-12-04T14:17:13.019Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4847,7 +4965,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.855Z",
+    "source_fetched_at": "2026-12-04T14:17:13.019Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4876,7 +4994,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.855Z",
+    "source_fetched_at": "2026-12-04T14:17:13.019Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4905,7 +5023,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.855Z",
+    "source_fetched_at": "2026-12-04T14:17:13.019Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4936,7 +5054,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/security-exposure-management/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.855Z",
+    "source_fetched_at": "2026-12-04T14:17:13.019Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4963,7 +5081,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -4993,7 +5111,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5020,7 +5138,7 @@
       "Hunting"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5047,7 +5165,7 @@
       "Hunting"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5074,7 +5192,7 @@
       "Hunting"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5104,7 +5222,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5135,7 +5253,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5164,7 +5282,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5191,7 +5309,7 @@
       "Hunting"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5219,7 +5337,7 @@
       "AI"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5252,7 +5370,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5280,7 +5398,7 @@
       "Hunting"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5310,7 +5428,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5339,7 +5457,7 @@
       "AI"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5366,7 +5484,7 @@
       "Automatisering"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5393,7 +5511,7 @@
       "Automatisering"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5420,7 +5538,7 @@
       "Hunting"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5447,7 +5565,7 @@
       "Hunting"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5475,7 +5593,7 @@
       "Teams"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5502,7 +5620,7 @@
       "Hunting"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5531,7 +5649,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5562,7 +5680,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5589,7 +5707,7 @@
       "Hunting"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5619,7 +5737,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5648,13 +5766,539 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/azure/sentinel/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:40.973Z",
+    "source_fetched_at": "2026-12-04T14:17:13.120Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
     "content_fingerprint": "6e064b0abbc1b3f9a7fae227b425b760430bb563fe7ff639505476bc20f9c2ad",
     "first_seen_at": "2026-09-09T10:43:19.223Z",
     "updated_at": "2026-09-09T10:43:19.223Z"
+  },
+  {
+    "id": "microsoft-entra-11-public-preview-hard-deletion-protection",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "Public Preview - Hard deletion protection",
+    "summary_no": "Type:",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-11-01",
+    "month": "2026-11",
+    "month_label": "November",
+    "release_stage": "Preview",
+    "platforms": [],
+    "theme_tags": [
+      "Generelt"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "58010be7a31692db0c34d874749dd21e5a9500198d92a85262e034eebb19d19c",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-11-new-feature",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "New feature",
+    "summary_no": "Service category: Entra Backup and Recovery Product capability: Entra Backup and Recovery",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-11-01",
+    "month": "2026-11",
+    "month_label": "November",
+    "release_stage": "Ikke oppgitt",
+    "platforms": [],
+    "theme_tags": [
+      "Identitet"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "df5bd6f6dfda3acc3fc0f40d900557ecd59510d0a4575aba70776008c25c0491",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-11-public-preview-role-enabled-group-synchronization",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "Public Preview - Role-enabled group synchronization",
+    "summary_no": "Type:",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-11-01",
+    "month": "2026-11",
+    "month_label": "November",
+    "release_stage": "Preview",
+    "platforms": [],
+    "theme_tags": [
+      "Generelt"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "b17b47858aa03b2718bca8345d3ae0530ff99793a132101c5e115c347402032d",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-11-public-preview-microsoft-entra-backup-and-recovery-premium",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "Public Preview - Microsoft Entra Backup and Recovery Premium",
+    "summary_no": "Type:",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-11-01",
+    "month": "2026-11",
+    "month_label": "November",
+    "release_stage": "Preview",
+    "platforms": [],
+    "theme_tags": [
+      "Identitet"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "bd0cc8acb611db3ab9b9cbe30476155c3eb4a7a59f6bb005b71efcb7f05d6546",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-10-public-preview-guest-lifecycle-policies-in-lifecycle-workflows",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "Public Preview - Guest lifecycle policies in Lifecycle Workflows",
+    "summary_no": "Type:",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-10-01",
+    "month": "2026-10",
+    "month_label": "Oktober",
+    "release_stage": "Preview",
+    "platforms": [],
+    "theme_tags": [
+      "Generelt"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "be827aeb0c33e981325dd71f1960f40b3e521dd50ed3d223176a84b67f966f17",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-10-new-feature",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "New feature",
+    "summary_no": "Service category: Lifecycle Workflows Product capability: Identity Governance",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-10-01",
+    "month": "2026-10",
+    "month_label": "Oktober",
+    "release_stage": "Ikke oppgitt",
+    "platforms": [],
+    "theme_tags": [
+      "Identitet",
+      "Governance"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "810411f417ffbecf4d8c1fa846922edf201c7856deb95a5d349d8f02af3ad771",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-10-public-preview-discover-and-govern-application-groups",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "Public Preview - Discover and govern application groups",
+    "summary_no": "Type:",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-10-01",
+    "month": "2026-10",
+    "month_label": "Oktober",
+    "release_stage": "Preview",
+    "platforms": [],
+    "theme_tags": [
+      "Generelt"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "7e6c9808a7872c60d9d4b1c13133e067cfe79c8f82254e0cad75904c2be35a99",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-09-general-availability-device-synchronization-with-microsoft-entra-cloud-sync",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "General Availability - Device synchronization with Microsoft Entra Cloud Sync",
+    "summary_no": "Type:",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-09-01",
+    "month": "2026-09",
+    "month_label": "September",
+    "release_stage": "GA",
+    "platforms": [
+      "Endpoint",
+      "Cloud"
+    ],
+    "theme_tags": [
+      "Identitet",
+      "Endpoint",
+      "Cloud"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "df429a58b272a60e39c7c37b1adc4d1264b9647dbbf0c2595fa2202c985a4f9c",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-09-new-feature",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "New feature",
+    "summary_no": "Service category: Provisioning Product capability: Device Lifecycle Management",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-09-01",
+    "month": "2026-09",
+    "month_label": "September",
+    "release_stage": "Ikke oppgitt",
+    "platforms": [
+      "Endpoint"
+    ],
+    "theme_tags": [
+      "Endpoint"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "ececd4d14bd33853e24bef2c595ff330baedcc957a383a2af932dff41df9db5d",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-09-public-preview-provision-cloud-users-from-microsoft-entra-id-to-active-directory",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "Public Preview - Provision cloud users from Microsoft Entra ID to Active Directory",
+    "summary_no": "Type:",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-09-01",
+    "month": "2026-09",
+    "month_label": "September",
+    "release_stage": "Preview",
+    "platforms": [
+      "Cloud"
+    ],
+    "theme_tags": [
+      "Identitet",
+      "Cloud"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "5709c28ec08d9a2fc0bfccda69edde49ded3ee132b22f27b8988e81f54861eb5",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-09-general-availability-network-data-loss-prevention-with-microsoft-purview",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "General Availability - Network data loss prevention with Microsoft Purview",
+    "summary_no": "Type:",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-09-01",
+    "month": "2026-09",
+    "month_label": "September",
+    "release_stage": "GA",
+    "platforms": [],
+    "theme_tags": [
+      "Governance"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "b4fd7571b1d78a2789f56859171dfecf57200f517c8b558aca01ab7fd77b4bef",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-08-public-preview-pim-custom-extensions",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "Public Preview - PIM custom extensions",
+    "summary_no": "Type:",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-08-01",
+    "month": "2026-08",
+    "month_label": "August",
+    "release_stage": "Preview",
+    "platforms": [],
+    "theme_tags": [
+      "Generelt"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "9475c58306fdffd0aecab524c6d67a7ecf314a8dccc61f64bf36b55f26f3b5e7",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-08-new-feature",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "New feature",
+    "summary_no": "Service category: Privileged Identity Management Product capability: Privileged Identity Management",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-08-01",
+    "month": "2026-08",
+    "month_label": "August",
+    "release_stage": "Ikke oppgitt",
+    "platforms": [],
+    "theme_tags": [
+      "Identitet"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "fd33e639e4240a4c7193f89b39b7c6ec2ddc6a22f0cdb0c93ce317f7f7722a7e",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-08-general-availability-tenant-governance-relationships",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "General Availability - Tenant governance relationships",
+    "summary_no": "Type:",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-08-01",
+    "month": "2026-08",
+    "month_label": "August",
+    "release_stage": "GA",
+    "platforms": [],
+    "theme_tags": [
+      "Governance"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "1c82e35640b021f94ad20d13c9efac8d2e2dc36cd932b1b14cb4d0286e13d75c",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-08-general-availability-related-tenants",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "General Availability - Related tenants",
+    "summary_no": "Type:",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-08-01",
+    "month": "2026-08",
+    "month_label": "August",
+    "release_stage": "GA",
+    "platforms": [],
+    "theme_tags": [
+      "Generelt"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "03e36237b58263edfed7e6e8b9d416fd87ef2e943fc21ba83a0e7a2f8e12cbe2",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-07-general-availability-unified-risk-signals-across-the-hybrid-attack-chain",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "General Availability - Unified risk signals across the hybrid attack chain",
+    "summary_no": "Type:",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-07-01",
+    "month": "2026-07",
+    "month_label": "Juli",
+    "release_stage": "GA",
+    "platforms": [],
+    "theme_tags": [
+      "Generelt"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "df3bfd74633a6a1f94042ef330d789bbab2a9c1d302574cc804dd4ae7dffc4dc",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-07-new-feature",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "New feature",
+    "summary_no": "Service category: Identity Protection Product capability: Identity Security & Protection",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-07-01",
+    "month": "2026-07",
+    "month_label": "Juli",
+    "release_stage": "Ikke oppgitt",
+    "platforms": [],
+    "theme_tags": [
+      "Identitet"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "0418d398536f6f5c55776a2f175137c931b82c79316a7ee23b82b2e9994ce14f",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-07-general-availability-prevent-conditional-access-bypass-during-windows-hello-enrollment",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "General Availability - Prevent Conditional Access bypass during Windows Hello enrollment",
+    "summary_no": "Type: Changed feature Service category: Conditional Access",
+    "impact_no": "Lavere påvirkning: mest relevant som kontekst eller planleggingssignal.",
+    "published_at": "2026-07-01",
+    "month": "2026-07",
+    "month_label": "Juli",
+    "release_stage": "GA",
+    "platforms": [
+      "Endpoint"
+    ],
+    "theme_tags": [
+      "Endpoint"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "fd920df8809e996e32881760a1992913482f089adee8610ce0a5be1622217642",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
+  },
+  {
+    "id": "microsoft-entra-07-general-availability-migration-policy-analyzer-path-recommendations",
+    "product_slug": "microsoft-entra",
+    "product": "Microsoft Entra",
+    "category": "Identity & Access",
+    "source_type": "whats-new",
+    "source_name": "Microsoft Learn",
+    "title": "General Availability - Migration Policy Analyzer path recommendations",
+    "summary_no": "Type:",
+    "impact_no": "Høy operasjonell påvirkning: bør vurderes raskt for migrering, deteksjoner eller arbeidsflyt.",
+    "published_at": "2026-07-01",
+    "month": "2026-07",
+    "month_label": "Juli",
+    "release_stage": "GA",
+    "platforms": [],
+    "theme_tags": [
+      "Generelt"
+    ],
+    "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
+    "date_precision": "month",
+    "release_stage_confidence": "inferred",
+    "impact_confidence": "inferred",
+    "content_fingerprint": "3e7da4c6ee5155bfd0dca2ac1cfcb4ba947e7e5a283242efee464d35e508e81a",
+    "first_seen_at": "2026-12-04T14:17:13.232Z",
+    "updated_at": "2026-12-04T14:17:13.232Z"
   },
   {
     "id": "microsoft-entra-06-general-availability-external-users-can-be-directly-assigned-to-access-packages",
@@ -5675,7 +6319,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5703,7 +6347,7 @@
       "Governance"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5733,7 +6377,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5763,7 +6407,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5793,7 +6437,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5820,7 +6464,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5847,7 +6491,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5875,7 +6519,7 @@
       "AI"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5902,7 +6546,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5929,7 +6573,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5956,7 +6600,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -5983,7 +6627,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6010,7 +6654,7 @@
       "AI"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6037,7 +6681,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6064,7 +6708,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6091,7 +6735,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6118,7 +6762,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6146,7 +6790,7 @@
       "Governance"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6173,7 +6817,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6203,7 +6847,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6232,7 +6876,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6262,7 +6906,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6290,7 +6934,7 @@
       "Governance"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6317,7 +6961,7 @@
       "Identitet"
     ],
     "url": "https://learn.microsoft.com/en-us/entra/fundamentals/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.015Z",
+    "source_fetched_at": "2026-12-04T14:17:13.232Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6347,7 +6991,7 @@
       "Governance"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6380,7 +7024,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6408,7 +7052,7 @@
       "Container"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6439,7 +7083,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6466,7 +7110,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6493,7 +7137,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6520,7 +7164,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6549,7 +7193,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6579,7 +7223,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6607,7 +7251,7 @@
       "Governance"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6634,7 +7278,7 @@
       "AI"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6665,7 +7309,7 @@
       "Governance"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6695,7 +7339,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6722,7 +7366,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6751,7 +7395,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6778,7 +7422,7 @@
       "AI"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6805,7 +7449,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6832,7 +7476,7 @@
       "AI"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6859,7 +7503,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6886,7 +7530,7 @@
       "AI"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6915,7 +7559,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6942,7 +7586,7 @@
       "Teams"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -6971,7 +7615,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -7001,7 +7645,7 @@
       "Cloud"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -7028,7 +7672,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -7055,7 +7699,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -7082,7 +7726,7 @@
       "Generelt"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -7109,7 +7753,7 @@
       "Governance"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -7136,7 +7780,7 @@
       "Governance"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",
@@ -7165,7 +7809,7 @@
       "Endpoint"
     ],
     "url": "https://learn.microsoft.com/en-us/purview/whats-new",
-    "source_fetched_at": "2026-12-03T06:09:41.301Z",
+    "source_fetched_at": "2026-12-04T14:17:13.794Z",
     "date_precision": "month",
     "release_stage_confidence": "inferred",
     "impact_confidence": "inferred",

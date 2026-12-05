@@ -1,8 +1,9 @@
 # Latest Microsoft Security News Changes
 
-Generated: 2026-12-04T14:17:17.595Z
+Generated: 2026-12-05T15:10:57.123Z
 
 - 2026-12-01 • Microsoft Defender for Endpoint • Preview • Preview/GA
+- 2026-12-01 • Microsoft Defender for Endpoint • Ikke oppgitt • GA Release version 20.126102.9.0 released: See enhancements and features for this release
 - 2026-12-01 • Microsoft Defender for Endpoint • Ikke oppgitt • GA Microsoft Defender for Endpoint now extends support to Linux desktops
 - 2026-12-01 • Microsoft Defender for Endpoint • Ikke oppgitt • GA Detects and alerts on unauthorized modifications to Defender configurations, files, directories,
 - 2026-12-01 • Microsoft Defender for Endpoint • Ikke oppgitt • GA Memory Scan extends Microsoft Defender for Endpoint protection capabilities on Linux
@@ -21,4 +22,3 @@ Generated: 2026-12-04T14:17:17.595Z
 - 2026-11-01 • Microsoft Entra • Ikke oppgitt • New feature
 - 2026-11-01 • Microsoft Entra • Preview • Public Preview - Role-enabled group synchronization
 - 2026-11-01 • Microsoft Entra • Preview • Public Preview - Microsoft Entra Backup and Recovery Premium
-- 2026-11-01 • Microsoft Sentinel • Ikke oppgitt • SAP solution pricing for ISOC customers

@@ -1,6 +1,6 @@
 # Latest Microsoft Security News Changes
 
-Generated: 2026-12-10T21:55:39.208Z
+Generated: 2026-12-11T22:49:40.775Z
 
 - 2026-12-01 • Microsoft Defender for Endpoint • Preview • Preview/GA
 - 2026-12-01 • Microsoft Defender for Endpoint • Ikke oppgitt • GA Release version 20.126102.9.0 released: See enhancements and features for this release

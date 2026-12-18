@@ -1,12 +1,11 @@
 # Latest Microsoft Security News Changes
 
-Generated: 2026-12-17T12:19:37.572Z
+Generated: 2026-12-18T11:56:58.084Z
 
-- 2026-12-01 • Microsoft Defender for Endpoint • Preview • Preview/GA
+- 2026-12-01 • Microsoft Defender for Endpoint • Ikke oppgitt • New network protection feature for Microsoft Defender for Endpoint on Linux
 - 2026-12-01 • Microsoft Defender for Endpoint • Preview • Preview
+- 2026-12-01 • Microsoft Defender for Endpoint • Deprecation • Deprecation of the legacy network protection feature
 - 2026-12-01 • Microsoft Defender for Endpoint • Ikke oppgitt • GA Release version 20.126102.9.0 released: See enhancements and features for this release
-- 2026-12-01 • Microsoft Defender for Endpoint • Ikke oppgitt • GA Microsoft Defender for Endpoint now extends support to Linux desktops
-- 2026-12-01 • Microsoft Defender for Endpoint • Ikke oppgitt • GA Detects and alerts on unauthorized modifications to Defender configurations, files, directories,
 - 2026-12-01 • Microsoft Defender for Office 365 • Ikke oppgitt • Continue your investigation in Advanced Hunting
 - 2026-12-01 • Microsoft Defender XDR • Preview • Preview) The
 - 2026-12-01 • Unified SecOps • Preview • Preview) The
@@ -22,3 +21,4 @@ Generated: 2026-12-17T12:19:37.572Z
 - 2026-11-01 • Microsoft Defender XDR • Ikke oppgitt • New location
 - 2026-11-01 • Microsoft Entra • Preview • Public Preview - Hard deletion protection
 - 2026-11-01 • Microsoft Entra • Ikke oppgitt • New feature
+- 2026-11-01 • Microsoft Entra • Preview • Public Preview - Role-enabled group synchronization

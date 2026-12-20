@@ -1,6 +1,6 @@
 # Latest Microsoft Security News Changes
 
-Generated: 2026-12-19T11:27:43.747Z
+Generated: 2026-12-20T11:36:20.157Z
 
 - 2026-12-01 • Microsoft Defender for Endpoint • Ikke oppgitt • New network protection feature for Microsoft Defender for Endpoint on Linux
 - 2026-12-01 • Microsoft Defender for Endpoint • Preview • Preview

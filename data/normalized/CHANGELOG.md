@@ -1,6 +1,6 @@
 # Latest Microsoft Security News Changes
 
-Generated: 2026-12-21T14:09:56.264Z
+Generated: 2026-12-22T13:27:02.568Z
 
 - 2026-12-01 • Microsoft Defender for Endpoint • Preview • Preview/GA
 - 2026-12-01 • Microsoft Defender for Endpoint • Preview • Preview
@@ -8,6 +8,7 @@ Generated: 2026-12-21T14:09:56.264Z
 - 2026-12-01 • Microsoft Defender for Endpoint • Deprecation • Deprecation of the legacy network protection feature
 - 2026-12-01 • Microsoft Defender for Office 365 • Ikke oppgitt • Continue your investigation in Advanced Hunting
 - 2026-12-01 • Microsoft Defender XDR • Preview • Preview) The
+- 2026-12-01 • Microsoft Sentinel • Ikke oppgitt • Export Lower Defender data costs recommendations to Excel
 - 2026-12-01 • Security Exposure Management • Preview • Effective business roles and departments for users (limited public preview)
 - 2026-12-01 • Unified SecOps • Preview • Preview) The
 - 2026-11-01 • Microsoft Defender for Cloud • Ikke oppgitt • Date Category Update November 4, 2026 Update Arc proxy support for Defender
@@ -21,4 +22,3 @@ Generated: 2026-12-21T14:09:56.264Z
 - 2026-11-01 • Microsoft Defender XDR • Ikke oppgitt • New
 - 2026-11-01 • Microsoft Defender XDR • Ikke oppgitt • New location
 - 2026-11-01 • Microsoft Entra • Preview • Public Preview - Hard deletion protection
-- 2026-11-01 • Microsoft Entra • Ikke oppgitt • New feature

@@ -1,6 +1,6 @@
 # Latest Microsoft Security News Changes
 
-Generated: 2026-12-22T13:27:02.568Z
+Generated: 2026-12-23T13:03:04.022Z
 
 - 2026-12-01 • Microsoft Defender for Endpoint • Preview • Preview/GA
 - 2026-12-01 • Microsoft Defender for Endpoint • Preview • Preview

@@ -1,7 +1,8 @@
 # Latest Microsoft Security News Changes
 
-Generated: 2026-12-23T13:03:04.022Z
+Generated: 2026-12-24T13:11:59.368Z
 
+- 2026-12-01 • Microsoft Defender for Cloud • Deprecation • Date Category Update December 23, 2026 Upcoming deprecation Defender for SQL on
 - 2026-12-01 • Microsoft Defender for Endpoint • Preview • Preview/GA
 - 2026-12-01 • Microsoft Defender for Endpoint • Preview • Preview
 - 2026-12-01 • Microsoft Defender for Endpoint • Ikke oppgitt • New network protection feature for Microsoft Defender for Endpoint on Linux
@@ -21,4 +22,3 @@ Generated: 2026-12-23T13:03:04.022Z
 - 2026-11-01 • Microsoft Defender XDR • Ikke oppgitt • New navigation
 - 2026-11-01 • Microsoft Defender XDR • Ikke oppgitt • New
 - 2026-11-01 • Microsoft Defender XDR • Ikke oppgitt • New location
-- 2026-11-01 • Microsoft Entra • Preview • Public Preview - Hard deletion protection
